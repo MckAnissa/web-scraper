@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Output files (optional: you can keep small sample outputs)
+outputs/quotes.csv
+outputs/quotes.json
